@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎶 Mood Based Music</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🎧 Mood Based Music Recommendation</h1>
+
+    <!-- Mood Selector -->
+    <select id="moodSelect" onchange="loadMusic()">
+      <option value=""  selected>-- Select your Mood --</option>
+      <option value="happy">😊 Happy</option>
+      <option value="sad">😔 Sad</option>
+      <option value="chill">🎶 Chill</option>
+      <option value="energetic">🔥 Energetic</option>
+      <option value="romantic">😍 Romantic</option>
+    </select>
+
+    <!-- Spotify Player -->
+    <iframe id="spotifyPlayer"
+      style="border-radius:12px"
+      width="320"
+      height="500"
+      frameborder="0"
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+      loading="lazy">
+    </iframe>
+  </div>
+  <!-- Floating emojis -->
+  <div id="emojiBackground"></div>
+
+  <script src="script.js"></script>
+</body>
+</html> . html
